@@ -15,7 +15,11 @@ always looking for opportunities to grow as an analyst and future entrepreneur.
 ---
 
 ## Projects
-*Coming soon! Check back as I build out my portfolio.*
+
+### [STORE Capital Net Lease Portfolio Analysis](https://github.com/romankrasm/store-capital-lease-analysis)
+SQL analysis in BigQuery and Excel portfolio analysis simulating 
+a net lease REIT data analyst workflow. Covers weighted average 
+cap rates, lease maturity analysis, and tenant concentration risk.
 
 ---
 
